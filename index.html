@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cashflow & Management Module - PiR Pre-Read</title>
+    <meta
+      name="description"
+      content="Executive pre-read for the DPR Hub Cashflow & Management Module concept."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-meter" aria-hidden="true"><span id="scrollMeter"></span></div>
+
+    <header class="site-header">
+      <a class="brand-lockup" href="#brief" aria-label="Cashflow module pre-read home">
+        <span class="brand-mark">DPR</span>
+        <span>
+          <strong>The Hub</strong>
+          <small>PiR executive pre-read</small>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="Pre-read sections">
+        <a href="#why">Why</a>
+        <a href="#concept">Concept</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#scope">Scope</a>
+        <a href="#data">Data</a>
+        <a href="#ask">PiR Ask</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="briefing-shell section-band" id="brief">
+        <div class="briefing-grid">
+          <article class="brief-copy">
+            <p class="eyebrow">Final draft for stakeholder / PiR review</p>
+            <h1>Cashflow & Management Module</h1>
+            <p class="lede">
+              A Hub-based planning layer that gives project teams a credible monthly billing
+              forecast, keeps it aligned to actuals, and creates a trusted signal for controllers,
+              MSR, EPM, and leadership visibility.
+            </p>
+            <div class="brief-actions" aria-label="Primary executive messages">
+              <a class="button primary" href="#ask">Review PiR Ask</a>
+              <a class="button secondary" href="#concept">Explore Concept</a>
+            </div>
+            <dl class="brief-stats">
+              <div>
+                <dt>Target impact</dt>
+                <dd>50%+ less manual controller forecast assembly where Excel is replaced</dd>
+              </div>
+              <div>
+                <dt>MVP focus</dt>
+                <dd>Monthly projected owner billings, not full treasury cash position</dd>
+              </div>
+              <div>
+                <dt>Pilot path</dt>
+                <dd>Small project set across different project stages; timing TBD</dd>
+              </div>
+            </dl>
+          </article>
+
+          <aside class="module-preview" aria-label="Cashflow module concept preview">
+            <div class="preview-topline">
+              <div>
+                <span class="product-kicker">Project 24081</span>
+                <h2>Billing Forecast</h2>
+              </div>
+              <span class="status-pill reviewed">Reviewed</span>
+            </div>
+            <div class="source-strip">
+              <span>Ediphi estimate: current</span>
+              <span>Schedule: needs review</span>
+              <span>CMiC actuals: locked through Mar</span>
+            </div>
+            <div class="forecast-visual" id="forecastVisual" aria-label="Forecast and actual billing chart">
+              <div class="chart-axis">
+                <span>Actuals</span>
+                <span>Forecast</span>
+              </div>
+              <div class="chart-bars" aria-hidden="true"></div>
+              <div class="chart-months" aria-hidden="true">
+                <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+                <span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+              </div>
+            </div>
+            <div class="preview-grid">
+              <div>
+                <span class="metric-label">Forecast total</span>
+                <strong>$48.2M</strong>
+              </div>
+              <div>
+                <span class="metric-label">Variance flagged</span>
+                <strong>$1.4M</strong>
+              </div>
+              <div>
+                <span class="metric-label">Unmapped items</span>
+                <strong>3</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-band intro-band" id="why">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Why it matters</p>
+            <h2>Replace fragile spreadsheet forecasting with a maintained project signal.</h2>
+          </div>
+          <div class="value-chain">
+            <article>
+              <span class="chain-number">01</span>
+              <h3>Current state</h3>
+              <p>
+                Teams and controllers recreate cashflow logic in local spreadsheets, then reconcile
+                estimate, schedule, owner billing, and actual billing data by hand.
+              </p>
+            </article>
+            <article>
+              <span class="chain-number">02</span>
+              <h3>Hub opportunity</h3>
+              <p>
+                The module starts from available project data, lets teams refine by bid package and
+                schedule logic, and preserves reviewed snapshots over time.
+              </p>
+            </article>
+            <article>
+              <span class="chain-number">03</span>
+              <h3>Executive value</h3>
+              <p>
+                Consistent forecast status, freshness, variance, and mapping quality create a more
+                reliable input for controller review, MSR, EPM, and future roll-up.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band concept-band" id="concept">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Concept model</p>
+            <h2>Four moves turn source data into a trusted billing forecast.</h2>
+          </div>
+
+          <div class="concept-layout">
+            <div class="concept-map" role="tablist" aria-label="Concept phases">
+              <button class="concept-node active" type="button" data-concept="generate" role="tab" aria-selected="true">
+                <span>Generate</span>
+                <small>System-assisted starting point</small>
+              </button>
+              <button class="concept-node" type="button" data-concept="refine" role="tab" aria-selected="false">
+                <span>Refine</span>
+                <small>Bid packages, dates, curves</small>
+              </button>
+              <button class="concept-node" type="button" data-concept="reconcile" role="tab" aria-selected="false">
+                <span>Reconcile</span>
+                <small>Actuals, locks, variance</small>
+              </button>
+              <button class="concept-node" type="button" data-concept="share" role="tab" aria-selected="false">
+                <span>Share</span>
+                <small>Snapshots, exports, MSR/EPM</small>
+              </button>
+            </div>
+
+            <article class="concept-detail" id="conceptDetail" aria-live="polite"></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band workflow-band" id="workflow">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Clickable workflow</p>
+            <h2>From eligible project to reviewed forecast.</h2>
+          </div>
+
+          <div class="journey-shell">
+            <div class="journey-steps" role="tablist" aria-label="Forecast workflow">
+              <button class="journey-step active" type="button" data-step="0" role="tab" aria-selected="true">
+                <span>1</span> Eligible
+              </button>
+              <button class="journey-step" type="button" data-step="1" role="tab" aria-selected="false">
+                <span>2</span> Seed
+              </button>
+              <button class="journey-step" type="button" data-step="2" role="tab" aria-selected="false">
+                <span>3</span> Map
+              </button>
+              <button class="journey-step" type="button" data-step="3" role="tab" aria-selected="false">
+                <span>4</span> Maintain
+              </button>
+              <button class="journey-step" type="button" data-step="4" role="tab" aria-selected="false">
+                <span>5</span> Snapshot
+              </button>
+            </div>
+
+            <div class="journey-stage">
+              <article class="journey-copy" id="journeyCopy" aria-live="polite"></article>
+              <div class="journey-art" aria-hidden="true">
+                <div class="mini-screen">
+                  <div class="mini-toolbar"></div>
+                  <div class="mini-row locked"></div>
+                  <div class="mini-row locked"></div>
+                  <div class="mini-row forecast"></div>
+                  <div class="mini-row forecast short"></div>
+                  <div class="mini-alert"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band scope-band" id="scope">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">MVP boundaries</p>
+            <h2>Keep the first release narrow enough to build and useful enough to trust.</h2>
+          </div>
+
+          <div class="scope-controls" role="tablist" aria-label="Scope filters">
+            <button class="scope-filter active" type="button" data-filter="mvp" aria-selected="true">In MVP</button>
+            <button class="scope-filter" type="button" data-filter="future" aria-selected="false">Future</button>
+            <button class="scope-filter" type="button" data-filter="decisions" aria-selected="false">Decisions</button>
+          </div>
+
+          <div class="scope-grid" id="scopeGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section-band data-band" id="data">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Data and integrations</p>
+            <h2>The Hub owns the planning layer; source systems remain authoritative.</h2>
+          </div>
+
+          <div class="data-flow" aria-label="System data flow">
+            <div class="source-system ediphi">
+              <strong>Ediphi</strong>
+              <span>Estimate version, bid packages, values</span>
+            </div>
+            <div class="source-system schedule">
+              <strong>Schedule Viewer / P6 / OPC</strong>
+              <span>Dates, milestones, timing logic</span>
+            </div>
+            <div class="source-system cmic">
+              <strong>CMiC</strong>
+              <span>Budgets, phase codes, actual billings</span>
+            </div>
+            <div class="hub-core">
+              <span class="hub-dot"></span>
+              <strong>Hub Cashflow Module</strong>
+              <span>Forecast distributions, mapping decisions, snapshots, review status</span>
+            </div>
+            <div class="consumer-system msr">
+              <strong>MSR</strong>
+              <span>Status, stale flag, module link</span>
+            </div>
+            <div class="consumer-system epm">
+              <strong>EPM / Finance</strong>
+              <span>Validated downstream output</span>
+            </div>
+          </div>
+
+          <div class="quality-strip">
+            <span>Label missing data</span>
+            <span>Preserve user edits</span>
+            <span>Show freshness</span>
+            <span>Fallback to manual input</span>
+            <span>Avoid overstated confidence</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band risk-band" id="risks">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Risk view</p>
+            <h2>The concept is viable if trust signals are treated as product surface.</h2>
+          </div>
+
+          <div class="risk-list" id="riskList"></div>
+        </div>
+      </section>
+
+      <section class="section-band ask-band" id="ask">
+        <div class="section-inner ask-layout">
+          <article>
+            <p class="eyebrow">PiR ask</p>
+            <h2>Approve a targeted pilot and resolve the build-lock questions.</h2>
+            <p>
+              The MVP should prove that project teams can start faster than a spreadsheet,
+              maintain monthly forecast credibility, and give controllers a signal they trust.
+            </p>
+          </article>
+
+          <div class="ask-panels">
+            <div class="ask-panel">
+              <h3>Decision needed</h3>
+              <ul>
+                <li>Qualifying project threshold and pilot project mix</li>
+                <li>Actual billing source and closed-period lock rule</li>
+                <li>EPM payload, timing, and status requirements</li>
+                <li>Owner-facing export format and acknowledgement guardrail</li>
+              </ul>
+            </div>
+            <div class="ask-panel">
+              <h3>Success looks like</h3>
+              <ul>
+                <li>Credible starting projection for eligible projects</li>
+                <li>Forecast grid, mapping, locked actuals, variance, and snapshots demo-ready</li>
+                <li>Controller spreadsheet assembly materially reduced</li>
+                <li>Review state and freshness visible to downstream consumers</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Prepared from Cashflow & Management Module PiR PRD v6</span>
+      <span>Owner: Roopa | UX/UI: Marina Rambo | PO / Tech Lead: TBD</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
